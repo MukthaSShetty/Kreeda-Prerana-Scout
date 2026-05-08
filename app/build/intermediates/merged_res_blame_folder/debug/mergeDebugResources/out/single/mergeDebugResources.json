@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_activity_add_athlete.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\activity_add_athlete.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_item_leaderboard.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\item_leaderboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_activity_performance_graph.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\activity_performance_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "com.kreeda.prerana.scout.app-debug-4:/layout_activity_batch_entry.xml.flat",
+        "source": "com.kreeda.prerana.scout.app-main-6:/layout/activity_batch_entry.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_item_athlete.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\item_athlete.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_activity_athlete_detail.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\activity_athlete_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_item_performance.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\item_performance.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_activity_leaderboard.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\activity_leaderboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_activity_add_performance.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\activity_add_performance.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-debug-4:\\layout_activity_batch_entry.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.7\\com.kreeda.prerana.scout.app-main-6:\\layout\\activity_batch_entry.xml"
+    }
+]
